@@ -1,0 +1,9 @@
+{
+  "name": "六级核心词库 · 单词游戏",
+  "short_name": "六级单词",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FBF7EE",
+  "theme_color": "#1F4A3B",
+  "icons": []
+}
